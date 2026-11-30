@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versioning follows [Semantic Versioning](https://semver.org/).
 
+## [3.17.0] — 2026-11-30
+
+Regenerated from attest v3.17.0: measured UI rules for the UX expert (`references/ui-rules-measured.md`, 35 rules with IDs, checks and default severities), wired into `design-review-checklist.md` and `ux-engineer --review`. Re-run `./install.sh` after upgrading so the new reference is linked.
+
 ## [3.16.1] — 2026-11-05
 
 `install.sh` registers bpm-code-search-mcp and bpm-memory-mcp with the Node their repo pins (`.nvmrc`), re-registers when the command changed, rebuilds on lockfile/Node change and verifies `initialize`; `doctor.sh` probes each server and names a Node-pin mismatch. Regenerated from attest v3.16.1.
