@@ -2,9 +2,9 @@
 
 All notable changes to this project are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versioning follows [Semantic Versioning](https://semver.org/).
 
-## [3.17.0] — 2026-11-30
+## [3.18.0] — 2026-11-30
 
-Regenerated from attest v3.17.0: measured UI rules for the UX expert (`references/ui-rules-measured.md`, 91 rules with IDs, checks and default severities, covering spacing (SP), type (TY), touch targets (TG), text inputs (IN), perception laws (LW), further UX laws (LX), hierarchy (HI), the generated look (GL), states and feedback (ST), responsive (RS), data tables (DT), dark theme (DK), a Web Interface Guidelines cross-check (WG), features driven by AI (AI), Nielsen heuristics (NN) and checkability (CK); sources: short UI/UX explainer videos, Anthropic's frontend-design skill, Taste Skill (MIT), Vercel's Web Interface Guidelines, lawsofux.com, Elastic UI table guidelines, Microsoft's Guidelines for Human-AI Interaction and Nielsen's usability heuristics), wired into `design-review-checklist.md` and `ux-engineer --review`. Re-run `./install.sh` after upgrading so the new reference is linked.
+Regenerated from attest v3.18.0: measured UI rules for the UX expert (`references/ui-rules-measured.md`, 91 rules with IDs, checks and default severities, covering spacing (SP), type (TY), touch targets (TG), text inputs (IN), perception laws (LW), further UX laws (LX), hierarchy (HI), the generated look (GL), states and feedback (ST), responsive (RS), data tables (DT), dark theme (DK), a Web Interface Guidelines cross-check (WG), features driven by AI (AI), Nielsen heuristics (NN) and checkability (CK); sources: short UI/UX explainer videos, Anthropic's frontend-design skill, Taste Skill (MIT), Vercel's Web Interface Guidelines, lawsofux.com, Elastic UI table guidelines, Microsoft's Guidelines for Human-AI Interaction and Nielsen's usability heuristics), wired into `design-review-checklist.md` and `ux-engineer --review`. Re-run `./install.sh` after upgrading so the new reference is linked.
 
 ## [3.16.1] — 2026-11-05
 
