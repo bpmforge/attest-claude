@@ -48,7 +48,7 @@ function findModule(plan, id) {
 // anywhere in this repo — trim+casefold before EVERY identity comparison.
 // Found by independent review (2026-07-07): without this, WIP=1 and the
 // anti-self-accept check both had a trivial bypass via casing/whitespace
-// variance ("bmatthews" vs "Bmatthews" vs "bmatthews ") — the second one
+// variance ("user" vs "USER" vs "user ") — the second one
 // directly defeats the don't-accept-your-own-work guarantee this whole
 // lifecycle exists to enforce, reachable purely through the public API,
 // no plan.json tampering required. Stored values (m.owner, history[].actor)

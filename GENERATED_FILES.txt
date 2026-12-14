@@ -295,6 +295,8 @@ scripts/lib/lifecycle-outbox.mjs
 scripts/lib/model-limits-sync.mjs
 scripts/lib/model-tiers.mjs
 scripts/lib/opencode-cli.mjs
+scripts/lib/opencode-hardening.mjs
+scripts/lib/opencode-hardening.test.mjs
 scripts/lib/reconciliation-matrix.mjs
 scripts/lib/reflow-audit.mjs
 scripts/lib/review-triggers.mjs

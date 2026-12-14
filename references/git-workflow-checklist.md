@@ -371,7 +371,7 @@ git clone --no-local . /tmp/clean-clone && cd /tmp/clean-clone && <test command>
 Many teams (and this user's setup) run Gitea as the source of truth with GitHub as a public mirror. Default remote topology for `--init`:
 
 ```
-origin     git@192.168.13.33:<user>/<repo>.git       (gitea, primary, push+pull)
+origin     git@192.168.0.33:<user>/<repo>.git       (gitea, primary, push+pull)
 github     git@github.com:<org>/<repo>.git           (mirror, push only)
 ```
 
@@ -380,7 +380,7 @@ github     git@github.com:<org>/<repo>.git           (mirror, push only)
 git push origin <branch>
 git push github <branch>
 # or configure origin with multiple push URLs:
-git remote set-url --add --push origin git@192.168.13.33:<user>/<repo>.git
+git remote set-url --add --push origin git@192.168.0.33:<user>/<repo>.git
 git remote set-url --add --push origin git@github.com:<org>/<repo>.git
 # now `git push origin` pushes to both
 ```
